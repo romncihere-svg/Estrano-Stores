@@ -1,6 +1,7 @@
 # Aether Studio Showcase — Production Engineering
+![Build Status](https://github.com/romncihere-svg/Estrano-Stores/actions/workflows/android.yml/badge.svg)
 
-A high-performance, offline-first Android application built with modern Kotlin standards. This project serves as a technical showcase for **Clean Architecture**, **Reactive Data Streams**, and **Enterprise Security**.
+A high-performance, offline-first Android application built with **Jetpack Compose** and modern Kotlin standards. This project serves as a technical showcase for **Clean Architecture**, **Reactive Data Streams**, and **Enterprise Security**.
 
 ## 🏗 Architecture
 The project follows **Clean Architecture** with a strict separation of concerns, implemented via the **MVVM + Repository Pattern**.
